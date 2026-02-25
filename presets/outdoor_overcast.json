@@ -1,0 +1,9 @@
+{
+  "hdri_path": "",
+  "hdri_rotation": 135.0,
+  "hdri_exposure": -0.5,
+  "hdri_tint": [0.92, 0.95, 1.0],
+  "turntable_frames": 120,
+  "cam_distance": 6.0,
+  "cam_height": 1.5
+}

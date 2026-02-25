@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pythonPanelDocument>
+  <interface name="hdri_manager" label="HDRI Light Rig Manager" icon="LOP_domelight" help_url="">
+    <script><![CDATA[
+import sys
+import os
+
+tool_dir = os.path.join(os.path.expanduser("~"), "projects", "hdri_light_rig_manager", "python")
+if tool_dir not in sys.path:
+    sys.path.insert(0, tool_dir)
+
+from hdri_manager.panel import HDRIManagerPanel
+
+def createInterface():
+    return HDRIManagerPanel()
+]]></script>
+    <includeInToolbarMenu menu_position="700" create_separator="false"/>
+    <help><![CDATA[
+HDRI Light Rig Manager
+
+USD-native look development lighting tool.
+Browse HDRIs, control lighting, save presets, and render contact sheets.
+
+Built by Mark Gross — cmptr.co
+    ]]></help>
+  </interface>
+</pythonPanelDocument>
